@@ -3,7 +3,7 @@ At the moment, TabFern has a split personality: the `master` branch is where dev
 ## Getting started
 
 1. Install Git. 
- - If you have never used git before, there are lots of tutorials online.  I found [Think Like a Git](http://think-like-a-git.net/) very helpful.  Remember that whatever you do on your local copy won't mess up anyone else, so you can relax :) .
+   - If you have never used git before, there are lots of tutorials online.  I found [Think Like a Git](http://think-like-a-git.net/) very helpful.  Remember that whatever you do on your local copy won't mess up anyone else, so you can relax :) .
 1. Install [node.js](https://nodejs.org/).  It comes with `npm`.
 1. At a command line, `npm install -g npx`.
 1. Fork this repo and clone your fork to your local machine.
@@ -17,11 +17,11 @@ We use a [Brunch](https://brunch.io/docs/getting-started)-based workflow.  See b
 1. Run `npm install`.  This will download all the other packages TabFern and its build process use.
 1. Run `npx brunch w`.  This will build `app/` and the other directories in the branch into `public/`.  It will also leave `brunch` running.  (To build but not leave `brunch` running, say `npx brunch b`.)
 1. Load the `public/` directory as an unpacked extension.
- - In Chrome, go to `chrome://extensions`.  Turn on "Developer Mode" in the upper right.  Click "Load unpacked" and navigate to the `public/` directory.  Click "Select folder."
- - In Firefox, see the [Firefox wiki page](https://github.com/cxw42/TabFern/wiki/Developing-on-Firefox).
+   - In Chrome, go to `chrome://extensions`.  Turn on "Developer Mode" in the upper right.  Click "Load unpacked" and navigate to the `public/` directory.  Click "Select folder."
+   - For Firefox, see the [Firefox wiki page](https://github.com/cxw42/TabFern/wiki/Developing-on-Firefox).
 1. Hack away!  As you make changes, `brunch` will automatically rebuild the files in `public/`.
 1. After you make changes to any files, refresh the TabFern or settings window to see them.
- - If you change anything in `manifest.json` or `app/bg`, you will probably need to reload the extension.  In Chrome, got to `chrome://extensions` and click the circular arrow in TabFern's box.
+   - If you change anything in `manifest.json` or `app/bg`, you will probably need to reload the extension.  In Chrome, got to `chrome://extensions` and click the circular arrow in TabFern's box.
 
 ## Why `brunch`?
 
